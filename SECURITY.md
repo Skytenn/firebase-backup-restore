@@ -7,7 +7,7 @@ https://github.com/Skytenn/firebase-backup-restore/security/advisories/new
 
 Do not disclose vulnerabilities, credentials, or backup data in public issues.
 
-This unreleased project has no promised support window. Report vulnerabilities privately to the repository owner using GitHub private vulnerability reporting once enabled. Do not post keys, decrypted archives or customer records publicly. A maintainer must configure a verified reporting channel before release.
+This experimental project has no promised support window. Private vulnerability reporting was verified enabled on 2026-12-15. Use the reporting link above; do not post keys, decrypted archives or customer records publicly.
 
 Admin credentials bypass rules. Treat archives as sensitive and keys as privileged secrets. No automatic overwrite or deletion is supported. See README for scope and resource limits.
 

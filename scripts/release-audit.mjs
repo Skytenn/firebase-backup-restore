@@ -1,12 +1,15 @@
 import {execFileSync} from 'node:child_process';
 import {readFileSync,readdirSync,writeFileSync} from 'node:fs';
 import {resolve,join} from 'node:path';
-const root=resolve(import.meta.dirname,'..'), source=resolve(root,'..');
+const root=resolve(import.meta.dirname,'..');
+// Scan this standalone repository by default; use an explicit source directory for provenance review.
+const source=process.argv[2] ? resolve(process.argv[2]) : root;
 const patterns=[
  ['private-key',/-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----/],
  ['github-token',/(?:ghp_|github_pat_)[A-Za-z0-9_]{25,}/],
  ['google-api-key',/AIza[A-Za-z0-9_-]{30,}/],
  ['aws-access-key',/AKIA[A-Z0-9]{16}/],
+ ['laravel-app-key',/^APP_KEY=base64:.+/m],
  ['credential-assignment',/(?:password|client_secret|private_key|access_token)\s*["']?\s*[:=]\s*["'][^"'\r\n]{12,}["']/i],
  ['email',/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i]
 ];

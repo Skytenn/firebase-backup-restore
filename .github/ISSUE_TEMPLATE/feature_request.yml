@@ -1,0 +1,10 @@
+name: Feature request
+description: Describe a concrete backup or recovery use case.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and proposed behavior
+    validations:
+      required: true
+

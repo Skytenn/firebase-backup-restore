@@ -50,3 +50,8 @@ Integration: start a Firestore emulator on 127.0.0.1:8189, set FIRESTORE_EMULATO
 ## License
 MIT is proposed in LICENSE. Confirm ownership and permission to relicense the original implementation before distribution. See RELEASE-REVIEW.md.
 
+## Contributing and maintenance
+See CONTRIBUTING.md, CODE_OF_CONDUCT.md and SECURITY.md. Report reproducible bugs using synthetic data through the issue templates. Private vulnerability reporting is enabled at https://github.com/Skytenn/firebase-backup-restore/security/advisories/new.
+Architecture details are in docs/ARCHITECTURE.md; the experimental release process is in docs/RELEASING.md. No versioned release or npm publication is claimed.
+Run `node scripts/release-audit.mjs` to scan this repository's reachable history and working files. An optional explicit source-directory argument enables a separate provenance review; reports never include matched secret values.
+

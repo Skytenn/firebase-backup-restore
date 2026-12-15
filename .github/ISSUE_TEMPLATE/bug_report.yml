@@ -1,0 +1,22 @@
+name: Bug report
+description: Report a reproducible toolkit problem (no secrets or customer data).
+body:
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction using synthetic data
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Node.js and toolkit versions
+    validations:
+      required: true
+
